@@ -189,7 +189,6 @@ def run_code():
         mystdout = io.StringIO()
         sys.stdout = mystdout
         redirected = True
-        print("[DEBUG] sys.stdout redirected")
         interpreter.interpret(ast)
         output = mystdout.getvalue()
         return jsonify({'output': output})
@@ -197,12 +196,10 @@ def run_code():
         error_msg = traceback.format_exc()
         print(f"[ERROR] Exception in run_code: {error_msg}")
         if redirected and 'old_stdout' in locals():
-            print("[DEBUG] Restoring sys.stdout in except")
             sys.stdout = old_stdout
         return jsonify({'output': '', 'error': error_msg}), 400
     finally:
         if redirected and 'old_stdout' in locals():
-            print("[DEBUG] Restoring sys.stdout in finally")
             sys.stdout = old_stdout
 
 @app.route('/explain', methods=['POST'])
@@ -234,4 +231,4 @@ def handle_exception(e):
 if __name__ == '__main__':
     port = int(os.environ.get('PORT', 5001))
     logger.info(f"Starting Primora backend on port {port}")
-    app.run(host='0.0.0.0', port=port, debug=True)
+    app.run(host='0.0.0.0', port=port, debug=os.environ.get('FLASK_DEBUG') == '1')

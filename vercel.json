@@ -1,0 +1,15 @@
+{
+  "outputDirectory": "website",
+  "buildCommand": "",
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/index" }
+  ],
+  "functions": { "api/index.py": { "maxDuration": 20 } },
+  "headers": [
+    { "source": "/(.*)", "headers": [
+      { "key": "X-Content-Type-Options", "value": "nosniff" },
+      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+      { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains" }
+    ] }
+  ]
+}

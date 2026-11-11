@@ -1,0 +1,6 @@
+__pycache__/
+site/
+docs/
+test_*.py
+*.md
+!README.md

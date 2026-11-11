@@ -2,8 +2,3 @@ flask
 flask-cors
 requests
 matplotlib
-mkdocs
-mkdocs-material
-mkdocstrings
-build
-twine
