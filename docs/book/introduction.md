@@ -1,6 +1,6 @@
 # Primora: Introduction
 
-Welcome to Primora, the next-generation programming language designed for AI, automation, and rapid application development. This introduction will give you an overview of what Primora is, why it was created, and how it empowers you to build intelligent applications with ease.
+Primora is a programming language for AI, automation and quick application development. This page covers what Primora is, why it exists and what you can build with it.
 
 ## What is Primora?
 Primora is a high-level, human-friendly language that blends traditional programming with AI-powered features. It is designed to be expressive, concise, and capable of integrating advanced AI and data science workflows out of the box.

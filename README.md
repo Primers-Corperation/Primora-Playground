@@ -18,14 +18,14 @@
 
 ## What is Primora?
 
-**Primora** is a revolutionary, security-first programming language designed for the next generation of developers. It seamlessly integrates:
+**Primora** is a security-first programming language that transpiles to Python. It includes:
 
 - **AI-Native Constructs** - Built-in AI operations for prediction, manipulation, and analysis
 - **Security-First Design** - Automatic source sanitization and code review
 - **Psychological Scripting** - Behavioral influence and persuasion mechanics
 - **Python Transpilation** - Easy integration with existing Python ecosystems
 - **Natural Language Interface** - Write code in plain English
-- **Domain-Specific Extensions** - Perfect for ethical hacking, AI development, and strategic systems
+- **Domain-Specific Extensions** - For ethical hacking, AI development and strategic systems
 
 ## Key Features
 

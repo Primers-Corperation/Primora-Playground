@@ -1,7 +1,7 @@
 # Primora FAQ
 
 ## What is Primora?
-A next-generation programming language for AI, automation, and rapid development.
+A programming language for AI, automation and quick development that transpiles to Python.
 
 ## How do I run Primora code?
 Use the [Primora Playground](https://primora-playground.windsurf.build) or set up locally.
